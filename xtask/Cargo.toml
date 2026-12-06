@@ -11,8 +11,8 @@ motu-m4-firmware = { path = "../crates/motu-m4-firmware" }
 motu-m4 = { path = "../crates/motu-m4" }
 clap = { version = "=4.6.10", features = ["derive"] }
 motu-m4-core = { path = "../crates/motu-m4-core" }
-sha2 = "=0.11.2"
-zip = { version = "=9.8.2", default-features = false, features = [
+sha2 = "=0.11.3"
+zip = { version = "=9.9.0", default-features = false, features = [
   "deflate-flate2-zlib-rs",
 ] }
 
