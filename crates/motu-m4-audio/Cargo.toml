@@ -9,11 +9,11 @@ publish = false
 [dependencies]
 motu-m4-core = { path = "../motu-m4-core" }
 hound = "=3.5.1"
-serde = { version = "=1.0.229", features = ["derive"] }
-serde_json = "=1.0.154"
+serde = { version = "=1.0.230", features = ["derive"] }
+serde_json = "=1.0.157"
 
 [target.'cfg(target_os = "linux")'.dependencies]
-alsa = "=0.12.1"
+alsa = "=0.12.2"
 libc = "=0.2.191"
 
 [lints]
